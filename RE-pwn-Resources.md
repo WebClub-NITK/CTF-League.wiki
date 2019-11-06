@@ -26,5 +26,5 @@ Reverse Engineering(or just Reversing) and pwning are closely related to one ano
 ## CTFs
 
 0. [picoCTF](https://picoctf.com/): picoCTF is probably the best CTF for beginners. It has challenges ranging from very easy to very tough. [2019picoCTF](https://2019game.picoctf.com/), [2018picoCTF](https://2018game.picoctf.com/)
-1. [eCTF-2018's re-pwn challenges](https://github.com/rsa-ctf/ectf2018/tree/master/re-pwn-final): This is last year's eCTF challenges. Beginner-friendly challenges. You can start solving challenges almost without any pre-requisites.
+1. [eCTF-2018's re-pwn challenges](https://github.com/rsa-ctf/ectf2018/tree/master/re-pwn-final): This is eCTF-2018's challenges. Beginner-friendly to medium level challenges. You can start solving challenges almost without any pre-requisites.
 2. [eCTF-2019's re challenges](https://github.com/WebClub-NITK/eCTF-2019/tree/master/RE), [eCTF-2019's pwn challenges](https://github.com/WebClub-NITK/eCTF-2019/tree/master/pwn): I suggest you to do it after solving 2018's eCTF challenges.
