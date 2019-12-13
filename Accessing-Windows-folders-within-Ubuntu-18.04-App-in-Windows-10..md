@@ -17,3 +17,4 @@
 
 1. Hold down `Shift` while right-clicking on your desired Windows folder
 2. Select "Open Linux shell here".
+> Make sure your Windows is up to date for the above option. (above release version 1809) 
